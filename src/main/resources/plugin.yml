@@ -1,0 +1,5 @@
+name: BlocksExporter
+version: '1.0'
+main: cc.synkdev.blocksExporter.BlocksExporter
+api-version: '1.21'
+authors: [ Synk_ ]
